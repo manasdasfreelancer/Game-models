@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="610" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#292B27"/>
+      <stop offset="1" stop-color="#171916"/>
+    </linearGradient>
+    <linearGradient id="shell" x1="225" y1="110" x2="415" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D0CEC3"/>
+      <stop offset="1" stop-color="#8B8D86"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="18" fill="url(#bg)"/>
+  <circle cx="320" cy="235" r="151" fill="#C99D59" fill-opacity=".08"/>
+  <ellipse cx="320" cy="414" rx="122" ry="17" fill="#090A08" fill-opacity=".6"/>
+  <path d="M309 94h22l12 51h-46l12-51Z" fill="#C99D59"/>
+  <circle cx="320" cy="88" r="13" fill="#E9CA8B"/>
+  <rect x="250" y="146" width="140" height="94" rx="43" fill="url(#shell)"/>
+  <rect x="240" y="178" width="160" height="31" rx="9" fill="#252A29"/>
+  <circle cx="283" cy="193" r="6" fill="#F1D59A"/>
+  <circle cx="357" cy="193" r="6" fill="#F1D59A"/>
+  <path d="M304 235h32v29h-32z" fill="#C99D59"/>
+  <path d="M254 262c0-10 8-18 18-18h96c10 0 18 8 18 18v91c0 11-9 20-20 20h-92c-11 0-20-9-20-20v-91Z" fill="url(#shell)"/>
+  <path d="M278 274h84v54h-84z" fill="#252A29"/>
+  <circle cx="320" cy="301" r="13" fill="#E9CA8B"/>
+  <circle cx="320" cy="301" r="7" fill="#C8892F"/>
+  <path d="m248 267-36 25-18 76 25 6 30-58 20-10-21-39Zm144 0 36 25 18 76-25 6-30-58-20-10 21-39Z" fill="url(#shell)"/>
+  <path d="m278 365-8 43 34 3 12-46h-38Zm84 0 8 43-34 3-12-46h38Z" fill="url(#shell)"/>
+  <path d="M270 407h44v18h-50l6-18Zm56 0h44l6 18h-50v-18Z" fill="#252A29"/>
+  <path d="M270 407h44v5h-44zm56 0h44v5h-44z" fill="#C99D59"/>
+  <text x="32" y="446" fill="#E7E4D9" fill-opacity=".72" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">WAYFINDER / SAMPLE ASSET</text>
+</svg>

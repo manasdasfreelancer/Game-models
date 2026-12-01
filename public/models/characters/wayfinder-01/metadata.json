@@ -1,0 +1,12 @@
+{
+  "id": "wayfinder-01",
+  "name": "Wayfinder",
+  "description": "An original low-poly survey droid built to demonstrate the character registry and interactive GLB viewer.",
+  "category": "Robots",
+  "modelPath": "/models/characters/wayfinder-01/model.glb",
+  "thumbnailPath": "/models/characters/wayfinder-01/thumbnail.svg",
+  "modelFormat": "GLB",
+  "animationList": [],
+  "createdAt": "2026-12-01",
+  "tags": ["sample", "robot", "low-poly"]
+}
