@@ -10,6 +10,7 @@
     "prebuild": "node scripts/build-character-index.mjs",
     "preview": "vite preview --host 0.0.0.0",
     "generate:sample": "node scripts/create-sample-character.mjs",
+    "generate:dev-ahuja": "node scripts/create-dev-ahuja.mjs",
     "index:characters": "node scripts/build-character-index.mjs"
   },
   "dependencies": {

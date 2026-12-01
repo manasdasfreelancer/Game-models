@@ -1,0 +1,12 @@
+{
+  "id": "dev-ahuja-01",
+  "name": "Dev Ahuja",
+  "description": "Original Indian male action-game protagonist with a tailored charcoal shirt, rolled sleeves, close-cropped beard, field watch, and refined tactical trousers.",
+  "category": "Action Protagonists",
+  "modelPath": "/models/characters/dev-ahuja-01/model.glb",
+  "thumbnailPath": "/models/characters/dev-ahuja-01/thumbnail.svg",
+  "modelFormat": "GLB",
+  "animationList": [],
+  "createdAt": "2026-12-01",
+  "tags": ["original", "protagonist", "action", "charcoal"]
+}
